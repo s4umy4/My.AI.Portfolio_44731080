@@ -1,0 +1,101 @@
+student_id,section,subject,classes_held,classes_attended,remaining_classes
+STU001,A,Mathematics,20,15,10
+STU001,A,Computer Networks,0,0,10
+STU001,A,Database Systems,30,10,5
+STU001,A,Artificial Intelligence,30,18,10
+STU002,B,Mathematics,36,23,10
+STU002,B,Computer Networks,30,22,12
+STU002,B,Database Systems,35,29,14
+STU002,B,Artificial Intelligence,40,37,8
+STU003,C,Mathematics,39,28,11
+STU003,C,Computer Networks,33,27,13
+STU003,C,Database Systems,38,34,15
+STU003,C,Artificial Intelligence,32,18,9
+STU004,D,Mathematics,31,24,12
+STU004,D,Computer Networks,36,32,14
+STU004,D,Database Systems,30,16,8
+STU004,D,Artificial Intelligence,35,22,10
+STU005,A,Mathematics,34,29,13
+STU005,A,Computer Networks,39,20,15
+STU005,A,Database Systems,33,20,9
+STU005,A,Artificial Intelligence,38,26,11
+STU006,B,Mathematics,37,34,14
+STU006,B,Computer Networks,31,18,8
+STU006,B,Database Systems,36,24,10
+STU006,B,Artificial Intelligence,30,23,12
+STU007,C,Mathematics,40,23,15
+STU007,C,Computer Networks,34,22,9
+STU007,C,Database Systems,39,29,11
+STU007,C,Artificial Intelligence,33,28,13
+STU008,D,Mathematics,32,20,8
+STU008,D,Computer Networks,37,27,10
+STU008,D,Database Systems,31,25,12
+STU008,D,Artificial Intelligence,36,33,14
+STU009,A,Mathematics,35,25,9
+STU009,A,Computer Networks,40,32,11
+STU009,A,Database Systems,34,30,13
+STU009,A,Artificial Intelligence,39,21,15
+STU010,B,Mathematics,38,30,10
+STU010,B,Computer Networks,32,28,12
+STU010,B,Database Systems,37,19,14
+STU010,B,Artificial Intelligence,31,19,8
+STU011,C,Mathematics,30,25,11
+STU011,C,Computer Networks,35,18,13
+STU011,C,Database Systems,40,24,15
+STU011,C,Artificial Intelligence,34,23,9
+STU012,D,Mathematics,33,30,12
+STU012,D,Computer Networks,38,22,14
+STU012,D,Database Systems,32,21,8
+STU012,D,Artificial Intelligence,37,28,10
+STU013,A,Mathematics,36,20,13
+STU013,A,Computer Networks,30,19,15
+STU013,A,Database Systems,35,26,9
+STU013,A,Artificial Intelligence,40,33,11
+STU014,B,Mathematics,39,24,14
+STU014,B,Computer Networks,33,24,8
+STU014,B,Database Systems,38,31,10
+STU014,B,Artificial Intelligence,32,29,12
+STU015,C,Mathematics,31,22,15
+STU015,C,Computer Networks,36,28,9
+STU015,C,Database Systems,30,26,11
+STU015,C,Artificial Intelligence,35,19,13
+STU016,D,Mathematics,34,26,8
+STU016,D,Computer Networks,39,33,10
+STU016,D,Database Systems,33,17,12
+STU016,D,Artificial Intelligence,38,23,14
+STU017,A,Mathematics,37,31,9
+STU017,A,Computer Networks,31,29,11
+STU017,A,Database Systems,36,21,13
+STU017,A,Artificial Intelligence,30,20,15
+STU018,B,Mathematics,40,36,10
+STU018,B,Computer Networks,34,19,12
+STU018,B,Database Systems,39,26,14
+STU018,B,Artificial Intelligence,33,25,8
+STU019,C,Mathematics,32,17,11
+STU019,C,Computer Networks,37,24,13
+STU019,C,Database Systems,31,22,15
+STU019,C,Artificial Intelligence,36,29,9
+STU020,D,Mathematics,35,22,12
+STU020,D,Computer Networks,40,28,14
+STU020,D,Database Systems,34,27,8
+STU020,D,Artificial Intelligence,39,35,10
+STU021,A,Mathematics,38,26,13
+STU021,A,Computer Networks,32,25,15
+STU021,A,Database Systems,37,32,9
+STU021,A,Artificial Intelligence,31,16,11
+STU022,B,Mathematics,30,23,14
+STU022,B,Computer Networks,35,30,8
+STU022,B,Database Systems,40,20,10
+STU022,B,Artificial Intelligence,34,20,12
+STU023,C,Mathematics,33,27,15
+STU023,C,Computer Networks,38,35,9
+STU023,C,Database Systems,32,18,11
+STU023,C,Artificial Intelligence,37,25,13
+STU024,D,Mathematics,36,32,8
+STU024,D,Computer Networks,30,17,10
+STU024,D,Database Systems,35,23,12
+STU024,D,Artificial Intelligence,40,30,14
+STU025,A,Mathematics,39,21,9
+STU025,A,Computer Networks,33,21,11
+STU025,A,Database Systems,38,27,13
+STU025,A,Artificial Intelligence,32,26,15
